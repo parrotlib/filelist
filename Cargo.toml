@@ -1,0 +1,13 @@
+[package]
+name = "lithium-filelist"
+version = "0.1.0"
+authors = ["dylancode <opendylan@proton.me>"]
+edition = "2024"
+
+[lib]
+name = "lithium_filelist"
+path = "src/lib.rs"
+
+[[bin]]
+name = "filelist"
+path = "src/main.rs"
