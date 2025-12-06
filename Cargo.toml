@@ -11,3 +11,6 @@ path = "src/lib.rs"
 [[bin]]
 name = "filelist"
 path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.100"
